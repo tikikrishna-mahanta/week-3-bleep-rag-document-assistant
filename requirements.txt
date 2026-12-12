@@ -1,0 +1,8 @@
+﻿pypdf
+sentence-transformers
+transformers
+torch
+numpy
+pandas
+matplotlib
+streamlit

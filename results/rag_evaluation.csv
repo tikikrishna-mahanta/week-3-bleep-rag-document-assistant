@@ -1,0 +1,5 @@
+Question,Type,Top_Similarity,Latency_Sec,Answer
+What topics are covered across the 4 weeks of the internship?,In-Scope,0.429,3.865,"Machine Learning in Week 1, Deep Learning in Week 2, Retrieval-Augmented Generation (RAG) in Week 3, and Agentic AI Workflows in Week 4."
+Where should the PDF project report be stored in the GitHub repository?,In-Scope,0.1419,0.018,I could not find relevant information in the uploaded documents to answer this question.
+Which embedding model and generator are recommended for CPU laptops?,In-Scope,0.3916,1.954,All-MiniLM-L6-v2
+What is the current stock price of NVIDIA today?,Out-of-Scope,-0.0077,0.021,I could not find relevant information in the uploaded documents to answer this question.

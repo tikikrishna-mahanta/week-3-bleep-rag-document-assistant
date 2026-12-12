@@ -1,0 +1,5 @@
+BLEEP Education AI Internship Handbook 2026
+1. Program Structure: The 4-week internship covers Machine Learning in Week 1, Deep Learning in Week 2, Retrieval-Augmented Generation (RAG) in Week 3, and Agentic AI Workflows in Week 4.
+2. Submission Guidelines: Interns must maintain an individual public GitHub repository for each project containing clean source code, a README.md file, requirements.txt, evaluation metrics, and an 8 to 12 page PDF project report inside the reports/ folder.
+3. Hardware Recommendations: CPU-only laptops with 8GB to 16GB RAM should use lightweight embeddings such as all-MiniLM-L6-v2, cosine vector indexing, and compact models like flan-t5-base for fast local inference.
+4. Evaluation Metrics: RAG pipelines are evaluated on retrieval similarity score, answer faithfulness to source context, out-of-scope refusal accuracy, and end-to-end latency.
